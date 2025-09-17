@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фаррух – изделия и реставрация из кожи</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #333; color: #fff; padding: 20px; text-align: center; }
+        section { padding: 20px; }
+        h1, h2 { margin-bottom: 10px; }
+        .services, .contacts { background: #f4f4f4; margin-top: 20px; padding: 20px; border-radius: 8px; }
+        footer { background: #333; color: #fff; text-align: center; padding: 10px; margin-top: 20px; }
+        .btn { display: inline-block; padding: 10px 20px; background: #444; color: #fff; text-decoration: none; border-radius: 5px; }
+        .btn:hover { background: #000; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Фаррух</h1>
+    <p>Реставрация и изделия из кожи</p>
+    <a href="https://t.me/username" class="btn">Связаться в Telegram</a>
+</header>
+
+<section>
+    <h2>Обо мне</h2>
+    <p>Я занимаюсь реставрацией и изготовлением изделий из кожи. Работаю с куртками, обувью, ремнями и аксессуарами.</p>
+</section>
+
+<section class="services">
+    <h2>Услуги</h2>
+    <ul>
+        <li>Ремонт курток из кожи</li>
+        <li>Реставрация обуви</li>
+        <li>Изготовление ремней</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Примеры работ</h2>
+    <p>Здесь можно вставить фото «до и после».</p>
+</section>
+
+<section class="contacts">
+    <h2>Контакты</h2>
+    <p>Телефон: +7 (999) 123-45-67</p>
+    <p>WhatsApp: <a href="https://wa.me/79991234567">Написать</a></p>
+    <p>Telegram: <a href="https://t.me/username">@username</a></p>
+</section>
+
+<footer>
+    <p>© Фаррух, 2025</p>
+</footer>
+
+</body>
+</html>
